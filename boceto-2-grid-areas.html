@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap');
+        body {
+            font-family: 'Press Start 2P', system-ui;
+            text-shadow: 1px #000;
+        }
+        #principal {
+            display: grid;
+            grid-template-areas: 
+            "header header" 
+            "nav main" 
+            "footer footer";
+            gap: 10px;
+        }
+        header {
+            grid-area: header;
+            display: grid;
+            border: 2px solid #3295d7;
+            padding: 15px;
+            border-radius: 3px;
+            text-align: center;
+            grid-template-columns: 1fr;
+            grid-template-rows: 1fr;            
+        }
+        nav {
+            grid-area: nav;
+            display: grid;
+            border: 2px solid #3295d7;
+            padding: 15px;
+            border-radius: 3px;
+            text-align: center;
+            grid-template-columns: 1fr;
+            grid-template-rows: repeat(10, 1fr);
+        }
+        main {
+            grid-area: main;
+            display: grid;
+            border: 2px solid #3295d7;
+            padding: 15px;
+            border-radius: 3px;
+            text-align: center;
+            grid-template-columns: 1fr;
+            grid-template-rows: 1fr;
+        }
+        footer {
+            grid-area: footer;
+            display: grid;
+            border: 2px solid #3295d7;
+            padding: 15px;
+            border-radius: 3px;
+            text-align: center;
+            grid-template-rows: repeat(2, 1fr);
+        }
+    </style>
+</head>
+<body>
+    <div id="principal">
+        <header>Encabezado</header>
+        <nav>Menu lateral
+            <ul>
+                <a href="main.html">Inicio</a>
+            </ul>
+        </nav>
+        <main>Contenido principal</main>
+        <footer>Pie de página</footer>
+    </div>
+</body>
+</html>
